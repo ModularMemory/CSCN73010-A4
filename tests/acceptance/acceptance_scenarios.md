@@ -2,9 +2,9 @@ Feature: Movie Ticket Booking
 Scenario: Successful booking
 Given a movie has 20 seats
 And a customer is 25 years old
-When 2 tickets are booked
+When 1 ticket is booked
 Then booking succeeds
-And 18 seats remain available
+And 19 seats remain available
 
 Feature: Movie Ticket Booking
 Scenario: Successful booking
